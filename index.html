@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rays Laundry Days | 24/7 Laundromat in Port Allegany, PA</title>
+  <meta name="description" content="Coin-operated 24 hour laundromat at 803 North Main Street in Port Allegany, PA. Open 24/7. Vending for drinks, snacks and detergent. Family owned since 2022.">
+  <meta name="theme-color" content="#7A2430">
+  <meta property="og:title" content="Rays Laundry Days | 24/7 Laundromat in Port Allegany, PA">
+  <meta property="og:description" content="Coin-operated 24 hour laundromat at 803 North Main Street in Port Allegany, PA. Open 24/7. Vending for drinks, snacks and detergent. Family owned since 2022.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="hero.jpg">
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Laundromat",
+    "name": "Rays Laundry Days",
+    "description": "Coin-operated laundromat open 24/7 at 803 North Main Street in Port Allegany, PA. Vending for drinks, snacks and detergent. Family owned since 2022.",
+    "telephone": "+1-814-377-7058",
+    "email": "rayslaundrydays801@gmail.com",
+    "image": [
+      "hero.jpg",
+      "washers.jpg",
+      "dryers.jpg",
+      "vending.jpg",
+      "sign.jpg"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "803 North Main Street",
+      "addressLocality": "Port Allegany",
+      "addressRegion": "PA",
+      "postalCode": "16743",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=100089960268697"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --burgundy: #7A2430;
+      --burgundy-dark: #5C1A24;
+      --teal: #2F6F6F;
+      --teal-deep: #1E4A4A;
+      --ink: #162326;
+      --muted: #4A5C5E;
+      --cream: #F6F3EC;
+      --paper: #FFFcf7;
+      --line: #D9E2E2;
+      --gold: #C4A035;
+      --focus: #1E6B6B;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(22, 35, 38, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: "Source Sans 3", "Segoe UI", sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--teal-deep); }
+    a:hover { color: var(--burgundy); }
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: #fff;
+      padding: 0.5rem 1rem;
+      z-index: 100;
+    }
+    .skip:focus { left: 0.75rem; top: 0.75rem; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.65rem 1rem;
+      background: rgba(255, 252, 247, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      color: inherit;
+      text-decoration: none;
+      min-width: 0;
+    }
+    .brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 650;
+      font-size: 1.02rem;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .brand-tag {
+      display: block;
+      font-family: "Source Sans 3", sans-serif;
+      font-weight: 600;
+      font-size: 0.75rem;
+      color: var(--teal);
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      min-height: 44px;
+      padding: 0.65rem 1.05rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border: 2px solid transparent;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--burgundy);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--burgundy-dark); color: #fff; }
+    .btn-secondary {
+      background: #fff;
+      color: var(--teal-deep);
+      border-color: var(--teal);
+    }
+    .btn-secondary:hover { background: #eef6f6; color: var(--teal-deep); }
+    .btn-ghost {
+      background: transparent;
+      color: #fff;
+      border-color: rgba(255,255,255,0.75);
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.12); color: #fff; }
+
+    .hero {
+      position: relative;
+      min-height: 34rem;
+      color: #fff;
+      display: flex;
+      align-items: flex-end;
+    }
+    .hero img.bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 62%;
+    }
+    .hero-shade {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(20, 30, 32, 0.15) 0%, rgba(20, 30, 32, 0.28) 40%, rgba(16, 22, 24, 0.88) 100%);
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      width: min(42rem, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 5.5rem 0 2.1rem;
+    }
+    .eyebrow {
+      display: inline-block;
+      margin: 0 0 0.65rem;
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #2A2108;
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 0.85rem;
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 650;
+      font-size: clamp(1.85rem, 7vw, 2.7rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+    .lede, .seo-line, p { margin: 0 0 1rem; }
+    .lede { font-size: 1.05rem; max-width: 36rem; }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1.15rem;
+    }
+
+    main { display: block; }
+    section { padding: 2.25rem 1rem; }
+    .wrap { width: min(68rem, 100%); margin: 0 auto; }
+    .narrow { width: min(42rem, 100%); margin: 0 auto; }
+    h2 {
+      margin: 0 0 0.9rem;
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 650;
+      font-size: 1.7rem;
+      letter-spacing: -0.02em;
+    }
+
+    .about {
+      background: var(--paper);
+    }
+    .seo-line { color: var(--muted); }
+
+    .gallery { background: #E7F0F0; }
+    .gallery-grid {
+      display: grid;
+      gap: 0.9rem;
+    }
+    figure {
+      margin: 0;
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    figure img {
+      width: 100%;
+      height: 14.5rem;
+      object-fit: cover;
+    }
+    figure.wide img { height: 16.5rem; object-position: 50% 70%; }
+    figure.sign img {
+      height: auto;
+      object-fit: contain;
+      background: #d5d8db;
+    }
+    figcaption {
+      padding: 0.7rem 0.9rem 0.9rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--teal-deep);
+    }
+
+    .amenities { background: var(--paper); }
+    .cards {
+      display: grid;
+      gap: 0.8rem;
+    }
+    .card {
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1rem 1.05rem;
+    }
+    .card h3 {
+      margin: 0 0 0.25rem;
+      font-size: 1.05rem;
+    }
+    .card p { margin: 0; color: var(--muted); font-size: 0.98rem; }
+
+    .visit { background: var(--teal-deep); color: #F4FFFE; }
+    .visit h2, .visit a { color: #fff; }
+    .visit a:hover { color: #F6D56B; }
+    .hours-badge {
+      display: inline-block;
+      margin-bottom: 1rem;
+      padding: 0.45rem 0.85rem;
+      background: var(--gold);
+      color: #2A2108;
+      font-weight: 700;
+      border-radius: 999px;
+    }
+    .contact-list {
+      list-style: none;
+      margin: 0 0 1.25rem;
+      padding: 0;
+    }
+    .contact-list li {
+      margin: 0 0 0.85rem;
+      padding-left: 0;
+    }
+    .label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      opacity: 0.8;
+      margin-bottom: 0.15rem;
+    }
+    .contact-list a, .contact-list span.value {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: #fff;
+      text-decoration: none;
+    }
+    .contact-list a {
+      border-bottom: 1px solid rgba(255,255,255,0.35);
+    }
+    .contact-list a:hover { border-bottom-color: #F6D56B; }
+    .visit-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .visit .btn-primary { background: #fff; color: var(--burgundy-dark); }
+    .visit .btn-primary:hover { background: var(--cream); color: var(--burgundy-dark); }
+
+    footer {
+      background: #10191A;
+      color: #D5DEDE;
+      padding: 1.4rem 1rem 1.8rem;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+    footer p { margin: 0 0 0.35rem; }
+    footer a { color: #fff; }
+
+    @media (max-width: 419px) {
+      header { padding: 0.55rem 0.75rem; }
+      .brand img { width: 44px; height: 44px; }
+      header .btn { padding: 0.5rem 0.8rem; font-size: 0.88rem; }
+    }
+    @media (min-width: 640px) {
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      figure.wide { grid-column: 1 / -1; }
+      figure.wide img { height: 22rem; }
+      .cards { grid-template-columns: 1fr 1fr; }
+      header { padding: 0.7rem 1.5rem; }
+      .brand-name { font-size: 1.2rem; }
+      section { padding: 2.8rem 1.5rem; }
+    }
+    @media (min-width: 900px) {
+      .hero { min-height: 38rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <a class="brand" href="#top">
+      <img src="logo.jpg" width="52" height="52" alt="Rays Laundry Days logo">
+      <span>
+        <span class="brand-name">Rays Laundry Days</span>
+        <span class="brand-tag">Open 24/7</span>
+      </span>
+    </a>
+    <a class="btn btn-primary" href="tel:+18143777058">Call (814) 377-7058</a>
+  </header>
+
+  <section class="hero" id="top">
+    <img class="bg" src="hero.jpg" alt="Inside Rays Laundry Days in Port Allegany, with coin-operated washers and front-load machines">
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">24 hour laundromat</p>
+      <h1>A 24/7 laundromat in Port Allegany, PA</h1>
+      <p class="lede">Coin-operated laundromat open 24/7 at 803 North Main Street in Port Allegany, PA. Vending for drinks, snacks and detergent. Family owned since 2022.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+18143777058">Call (814) 377-7058</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=803+North+Main+Street,+Port+Allegany,+PA+16743">Get directions</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="content">
+    <section class="about">
+      <div class="narrow">
+        <h2>A coin laundry in McKean County</h2>
+        <p>Searching for a laundromat or 24/7 laundry near me in Port Allegany? Rays Laundry Days is a 24 hour coin laundry serving McKean County. Stop in any time, day or night, whether you live nearby or are just passing through.</p>
+        <p class="seo-line">We are a self-serve, coin-operated laundromat at 803 North Main Street, open all day and all night.</p>
+      </div>
+    </section>
+
+    <section class="gallery" aria-labelledby="photos-heading">
+      <div class="wrap">
+        <h2 id="photos-heading">See the shop</h2>
+        <div class="gallery-grid">
+          <figure class="wide">
+            <img src="washers.jpg" alt="A row of coin-operated washers along the teal wall at Rays Laundry Days" width="1800" height="1249">
+            <figcaption>Coin-operated washers</figcaption>
+          </figure>
+          <figure>
+            <img src="dryers.jpg" alt="Stacked dryers under the Rays Laundry Days banner inside the laundromat" width="1650" height="1406">
+            <figcaption>Dryers</figcaption>
+          </figure>
+          <figure>
+            <img src="vending.jpg" alt="Detergent, snack, and drink vending machines beside a seating area at Rays Laundry Days" width="1800" height="1350">
+            <figcaption>Vending for drinks, snacks and detergent</figcaption>
+          </figure>
+          <figure class="wide sign">
+            <img src="sign.jpg" alt="The Rays Laundry Days sign at 803 North Main Street in Port Allegany, reading Open 24/7" width="1800" height="914">
+            <figcaption>Our sign at 803 North Main Street, Port Allegany</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="amenities" aria-labelledby="amenities-heading">
+      <div class="wrap">
+        <h2 id="amenities-heading">Amenities</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Coin-operated machines</h3>
+            <p>Self-serve washers and dryers for everyday 24/7 laundry.</p>
+          </article>
+          <article class="card">
+            <h3>Open 24/7</h3>
+            <p>Open 24 hours, 7 days a week.</p>
+          </article>
+          <article class="card">
+            <h3>Vending</h3>
+            <p>Vending for drinks, snacks and detergent.</p>
+          </article>
+          <article class="card">
+            <h3>Family owned since 2022</h3>
+            <p>A local coin laundry in Port Allegany, McKean County.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-heading">
+      <div class="narrow">
+        <h2 id="visit-heading">Visit and contact</h2>
+        <p class="hours-badge">Open 24 hours, 7 days a week</p>
+        <ul class="contact-list">
+          <li>
+            <span class="label">Address</span>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=803+North+Main+Street,+Port+Allegany,+PA+16743">803 North Main Street, Port Allegany, PA 16743</a>
+          </li>
+          <li>
+            <span class="label">Phone</span>
+            <a href="tel:+18143777058">(814) 377-7058</a>
+          </li>
+          <li>
+            <span class="label">Email</span>
+            <a href="mailto:rayslaundrydays801@gmail.com">rayslaundrydays801@gmail.com</a>
+          </li>
+          <li>
+            <span class="label">Hours</span>
+            <span class="value">Open 24 hours, 7 days a week</span>
+          </li>
+        </ul>
+        <div class="visit-actions">
+          <a class="btn btn-primary" href="https://www.facebook.com/profile.php?id=100089960268697">Visit our Facebook Page</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=803+North+Main+Street,+Port+Allegany,+PA+16743">Get directions</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Rays Laundry Days</p>
+    <p>803 North Main Street, Port Allegany, PA 16743</p>
+    <p><a href="tel:+18143777058">(814) 377-7058</a></p>
+  </footer>
+</body>
+</html>
